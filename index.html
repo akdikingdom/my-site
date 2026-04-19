@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regalia — Curated Luxury</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" aria-label="Regalia">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 82" height="57" aria-hidden="true">
+          <g transform="translate(44,41)" fill="none">
+            <path d="M0,-34 L26,0 L0,34 L-26,0 Z" stroke="currentColor" stroke-width="1.3"/>
+            <path d="M0,-20 L15,0 L0,20 L-15,0 Z" stroke="currentColor" stroke-width="0.75" opacity="0.38"/>
+            <line x1="0"  y1="-9"  x2="0"   y2="-20" stroke="#9A6820" stroke-width="0.9"/>
+            <line x1="0"  y1="9"   x2="0"   y2="20"  stroke="#9A6820" stroke-width="0.9"/>
+            <line x1="9"  y1="0"   x2="15"  y2="0"   stroke="#9A6820" stroke-width="0.9"/>
+            <line x1="-9" y1="0"   x2="-15" y2="0"   stroke="#9A6820" stroke-width="0.9"/>
+            <circle r="3.5" fill="#9A6820"/>
+          </g>
+          <text x="86" y="37"
+                font-family="'Cormorant Garamond', Georgia, serif"
+                font-size="27" font-weight="300" letter-spacing="9"
+                fill="currentColor">REGALIA</text>
+          <line x1="86" y1="47" x2="306" y2="47" stroke="#9A6820" stroke-width="0.8"/>
+          <text x="87" y="61"
+                font-family="'Raleway', sans-serif"
+                font-size="6.8" font-weight="400" letter-spacing="4.2"
+                fill="#9A6820">LUXURY CURATED</text>
+        </svg>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#edit">The Edit</a></li>
+        <li><a href="#philosophy">Philosophy</a></li>
+        <li><a href="#founder">Founder</a></li>
+        <li><a href="#contact" class="nav-cta">Talk to Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <!-- Slideshow -->
+    <div class="hero-slides">
+      <div class="hero-slide" style="animation-delay:0s">
+        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=1920&q=80" alt="" aria-hidden="true">
+      </div>
+      <div class="hero-slide" style="animation-delay:6s">
+        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1920&q=80" alt="" aria-hidden="true">
+      </div>
+      <div class="hero-slide" style="animation-delay:12s">
+        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1920&q=80" alt="" aria-hidden="true">
+      </div>
+    </div>
+    <!-- Dark overlay -->
+    <div class="hero-overlay"></div>
+    <!-- Content -->
+    <div class="hero-inner">
+      <div class="hero-eyebrow">Est. 2026 &mdash; Mumbai</div>
+      <h1 class="hero-headline">
+        The edit exists<br>
+        because most luxury<br>
+        <em>doesn&rsquo;t deserve the name.</em>
+      </h1>
+      <p class="hero-sub">
+        Handbags, sunglasses, jewellery, fragrances &mdash;<br class="br-desk">
+        curated for buyers who&rsquo;ve stopped wasting time on the wrong things.
+      </p>
+      <div class="hero-actions">
+        <a href="#edit" class="btn-primary">Explore the Edit</a>
+        <a href="#contact" class="btn-ghost-light">Talk to Us</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- THE EDIT -->
+  <section id="edit">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">The Edit</span>
+        <h2>Four categories.<br>No filler.</h2>
+        <p class="section-intro">Each one chosen basis quality of craft and relevance to a specific kind of buyer. Not basis what&rsquo;s trending.</p>
+      </div>
+      <div class="edit-grid">
+        <div class="edit-card reveal">
+          <div class="edit-card-img">
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80" alt="Luxury handbag">
+          </div>
+          <div class="edit-card-body">
+            <span class="edit-number">01</span>
+            <div class="edit-divider"></div>
+            <h3>Handbags</h3>
+            <p>Not a catalogue. A point of view on form, craft, and what belongs on your arm for the next ten years. Selected basis construction, material integrity, and longevity of design.</p>
+            <a href="#contact" class="edit-link">Enquire <span>&rarr;</span></a>
+          </div>
+        </div>
+        <div class="edit-card reveal">
+          <div class="edit-card-img">
+            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80" alt="Luxury sunglasses">
+          </div>
+          <div class="edit-card-body">
+            <span class="edit-number">02</span>
+            <div class="edit-divider"></div>
+            <h3>Sunglasses</h3>
+            <p>The most visible thing you wear. Optical quality first, frame design second &mdash; both matter, but in that order. The edit reflects that. You won&rsquo;t have to choose between the two.</p>
+            <a href="#contact" class="edit-link">Enquire <span>&rarr;</span></a>
+          </div>
+        </div>
+        <div class="edit-card reveal">
+          <div class="edit-card-img">
+            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=80" alt="Light jewellery">
+          </div>
+          <div class="edit-card-body">
+            <span class="edit-number">03</span>
+            <div class="edit-divider"></div>
+            <h3>Light Jewellery</h3>
+            <p>Pieces that don&rsquo;t demand attention &mdash; they reward it. For the buyer who knows the difference between wearing jewellery and being defined by it. Precision, not statement.</p>
+            <a href="#contact" class="edit-link">Enquire <span>&rarr;</span></a>
+          </div>
+        </div>
+        <div class="edit-card reveal">
+          <div class="edit-card-img">
+            <img src="https://images.pexels.com/photos/1961792/pexels-photo-1961792.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop" alt="Luxury fragrance">
+          </div>
+          <div class="edit-card-body">
+            <span class="edit-number">04</span>
+            <div class="edit-divider"></div>
+            <h3>Fragrances</h3>
+            <p>Scent is the most personal luxury. Our edit skips the familiar and goes directly to what&rsquo;s worth discovering &mdash; chosen basis originality of composition and staying power.</p>
+            <a href="#contact" class="edit-link">Enquire <span>&rarr;</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section id="philosophy">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Why Regalia</span>
+        <h2>We start with<br>the customer.<br>Not the category.</h2>
+      </div>
+      <div class="philosophy-grid">
+        <div class="philosophy-card reveal">
+          <div class="philosophy-roman">I</div>
+          <h4>Craft before brand.</h4>
+          <p>The quality of what&rsquo;s made matters more than the name on the label. Every product in the edit earned its place basis what it is &mdash; not basis the marketing budget behind it.</p>
+        </div>
+        <div class="philosophy-card reveal">
+          <div class="philosophy-roman">II</div>
+          <h4>Longevity over trend.</h4>
+          <p>Products that hold their value in use, not just in the moment of purchase. The buyer who returns is the buyer we&rsquo;re building for. So we choose basis what endures.</p>
+        </div>
+        <div class="philosophy-card reveal">
+          <div class="philosophy-roman">III</div>
+          <h4>Curation with conviction.</h4>
+          <p>Every product here is here because someone made a call. No algorithm. No volume play. A deliberate decision, basis what a buyer with genuine standards would want to find.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUNDER -->
+  <section id="founder">
+    <div class="container">
+      <div class="founder-layout">
+        <div class="founder-label reveal">
+          <span>Founder&rsquo;s Note</span>
+        </div>
+        <div class="founder-body">
+          <blockquote class="founder-quote reveal">
+            &ldquo;I&rsquo;ve spent years building and acquiring consumer businesses. I&rsquo;ve watched brands chase volume, discount their way to relevance, and confuse activity for value. I don&rsquo;t believe in it.&rdquo;
+          </blockquote>
+          <div class="founder-text reveal">
+            <p>Regalia exists basis a different conviction &mdash; that the right customer, offered the right product, needs no persuading. They recognise quality. They&rsquo;ve been waiting for someone to curate with the same seriousness they bring to buying.</p>
+            <p>Hence, we built Regalia the way I&rsquo;d want to find it: deliberate, narrow, uncompromising. Four categories. No noise. Everything chosen basis what endures.</p>
+          </div>
+          <div class="founder-sig reveal">&mdash; AKD, Founder</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">From Our Clients</span>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-mark">&ldquo;</div>
+          <p>Finally, a luxury edit that isn&rsquo;t trying to be everything to everyone. You can tell someone actually made choices here.</p>
+          <div class="testimonial-author">&mdash; Client, Dubai</div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="testimonial-mark">&ldquo;</div>
+          <p>I bought three pieces in my first visit. Usually I browse for weeks. The curation made the decision easy.</p>
+          <div class="testimonial-author">&mdash; Client, Mumbai</div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="testimonial-mark">&ldquo;</div>
+          <p>The quality-to-price relationship is the best I&rsquo;ve found. Nothing here is overpriced for the name &mdash; it&rsquo;s priced basis what it is.</p>
+          <div class="testimonial-author">&mdash; Client, Singapore</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section id="cta-strip">
+    <div class="container">
+      <div class="cta-inner">
+        <h2 class="reveal">The edit is live.<br><em>Take a look.</em></h2>
+        <p class="reveal">Curation means things change. Products leave when something better arrives.<br>The best time to look is now.</p>
+        <a href="#contact" class="btn-primary-light reveal">Explore the Edit</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-layout">
+        <div class="contact-left reveal">
+          <span class="section-eyebrow">Talk to Us</span>
+          <h2>Direct access.<br>No friction.</h2>
+          <p>If you want to know more about a product, need a recommendation basis what you&rsquo;re looking for, or have a question the edit doesn&rsquo;t answer &mdash; ask directly.</p>
+          <button class="chat-trigger" id="chat-open">
+            <span class="chat-dot"></span>
+            Ask about the edit
+          </button>
+          <p class="contact-note">We respond within 24 hours. Always.</p>
+        </div>
+        <div class="contact-right reveal">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="interest">I&rsquo;m interested in</label>
+              <select id="interest" name="interest">
+                <option value="">Select a category</option>
+                <option value="handbags">Handbags</option>
+                <option value="sunglasses">Sunglasses</option>
+                <option value="jewellery">Light Jewellery</option>
+                <option value="fragrances">Fragrances</option>
+                <option value="general">General enquiry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="What are you looking for?" rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Send Enquiry</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">REGALIA</div>
+          <p class="footer-tagline">Curated luxury. No filler.</p>
+        </div>
+        <nav class="footer-nav">
+          <a href="#edit">The Edit</a>
+          <a href="#philosophy">Philosophy</a>
+          <a href="#founder">Founder</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer-cats">
+          <span>Handbags</span>
+          <span class="dot">&middot;</span>
+          <span>Sunglasses</span>
+          <span class="dot">&middot;</span>
+          <span>Jewellery</span>
+          <span class="dot">&middot;</span>
+          <span>Fragrances</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Regalia. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WIDGETS -->
+  <div class="widgets-root" id="widgets-root">
+
+    <!-- Launcher buttons -->
+    <div class="chat-launchers" id="chat-launchers">
+      <button class="launcher-proposal" id="proposal-open">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+          <polyline points="14 2 14 8 20 8"/>
+          <line x1="16" y1="13" x2="8" y2="13"/>
+          <line x1="16" y1="17" x2="8" y2="17"/>
+        </svg>
+        <span>Get Proposal</span>
+      </button>
+      <button class="chat-bubble" id="chat-bubble">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+        </svg>
+        <span>Ask me anything</span>
+      </button>
+    </div>
+
+    <!-- Q&A Chat Panel -->
+    <div class="chat-panel" id="chat-panel">
+      <div class="chat-panel-header">
+        <div class="chat-panel-title">
+          <span class="chat-online-dot"></span>
+          <span>Regalia</span>
+        </div>
+        <button class="chat-panel-close" id="chat-close">&#x2715;</button>
+      </div>
+      <div class="chat-messages" id="chat-messages">
+        <div class="chat-msg bot">
+          Hello. I know the edit well &mdash; ask me about any of our categories, or what might suit you.
+        </div>
+      </div>
+      <div class="chat-input-row">
+        <input type="text" id="chat-input" placeholder="Ask about the edit&hellip;" autocomplete="off">
+        <button id="chat-send">&#8594;</button>
+      </div>
+    </div>
+
+    <!-- Proposal Panel -->
+    <div class="proposal-panel" id="proposal-panel">
+      <div class="proposal-header">
+        <div class="proposal-header-title">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+          <span>Get a Proposal</span>
+        </div>
+        <button class="proposal-close" id="proposal-close">&#x2715;</button>
+      </div>
+      <div class="proposal-progress-wrap">
+        <div class="proposal-progress-track">
+          <div class="proposal-progress-fill" id="proposal-progress-fill"></div>
+        </div>
+        <span class="proposal-progress-label" id="proposal-progress-label">Step 1 of 6</span>
+      </div>
+      <div class="chat-messages" id="proposal-messages"></div>
+      <div class="chat-input-row">
+        <input type="text" id="proposal-input" placeholder="Your answer&hellip;" autocomplete="off">
+        <button id="proposal-send">&#8594;</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

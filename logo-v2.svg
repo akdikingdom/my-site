@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 80" width="290" height="80" role="img" aria-label="Regalia — typographic logo">
+  <title>Regalia</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,300;1,400&amp;family=Raleway:wght@300&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- ── ITALIC WORDMARK ── -->
+  <text
+    x="12" y="48"
+    font-family="'Cormorant Garamond', Georgia, serif"
+    font-size="46"
+    font-weight="300"
+    font-style="italic"
+    letter-spacing="7"
+    fill="currentColor">REGALIA</text>
+
+  <!-- Extended cognac baseline — spills beyond the text edges -->
+  <line x1="2" y1="57" x2="282" y2="57" stroke="#9A6820" stroke-width="0.9"/>
+
+  <!-- Thin counter-rule above (very delicate, optical balance) -->
+  <line x1="12" y1="10" x2="240" y2="10" stroke="currentColor" stroke-width="0.4" opacity="0.25"/>
+
+  <!-- Sub-label: centred under the rule -->
+  <text
+    x="12" y="72"
+    font-family="'Raleway', sans-serif"
+    font-size="6.5"
+    font-weight="300"
+    letter-spacing="5.5"
+    fill="#9A6820">EST. MMXXVI</text>
+</svg>

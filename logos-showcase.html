@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regalia — Logo Options</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ivory:      #F6F1E7;
+      --warm-black: #16110B;
+      --cognac:     #9A6820;
+      --border:     #DDD4C0;
+      --border-dk:  #2E2419;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Raleway', sans-serif;
+      font-weight: 300;
+      background: #EBEBEB;
+      padding: 3rem 2rem 5rem;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 0.7rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #888;
+      font-weight: 400;
+      margin-bottom: 3rem;
+    }
+
+    /* ── LOGO BLOCK ── */
+    .logo-block {
+      max-width: 900px;
+      margin: 0 auto 4rem;
+    }
+    .logo-label {
+      font-size: 0.65rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #999;
+      font-weight: 400;
+      margin-bottom: 1rem;
+      padding-left: 2px;
+    }
+    .logo-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+    }
+
+    /* ── SWATCH PANELS ── */
+    .swatch {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3.5rem 2.5rem;
+      min-height: 160px;
+    }
+    .swatch-label {
+      font-size: 0.6rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 400;
+      margin-top: 1rem;
+      display: block;
+      text-align: center;
+    }
+    .swatch-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Light background */
+    .on-light {
+      background: var(--ivory);
+      color: var(--warm-black);
+    }
+    .on-light .swatch-label { color: var(--cognac); }
+    .on-light img,
+    .on-light object { color: var(--warm-black); }
+
+    /* Dark background */
+    .on-dark {
+      background: var(--warm-black);
+      color: var(--ivory);
+    }
+    .on-dark .swatch-label { color: var(--cognac); }
+
+    /* SVG colour inheritance via CSS filter for dark bg */
+    .on-light .logo-svg  { filter: none; }
+    .on-dark  .logo-svg  {
+      /* Recolour dark strokes/fills to ivory using CSS — works because SVG uses currentColor */
+      color: var(--ivory);
+    }
+
+    .logo-svg {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* ── DIVIDER ── */
+    .divider {
+      max-width: 900px;
+      margin: 0 auto 4rem;
+      border: none;
+      border-top: 1px solid #D0D0D0;
+    }
+
+    /* ── USAGE NOTES ── */
+    .notes {
+      max-width: 900px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+    .note-card {
+      background: white;
+      padding: 1.75rem 2rem;
+      border-top: 2px solid var(--cognac);
+    }
+    .note-card h3 {
+      font-size: 0.68rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--cognac);
+      font-weight: 400;
+      margin-bottom: 0.9rem;
+    }
+    .note-card p {
+      font-size: 0.8rem;
+      color: #555;
+      line-height: 1.75;
+    }
+
+    @media (max-width: 600px) {
+      .logo-pair  { grid-template-columns: 1fr; }
+      .notes      { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Regalia &mdash; Logo Options</h1>
+
+  <!-- ── LOGO 1 ── -->
+  <div class="logo-block">
+    <p class="logo-label">Logo 1 &mdash; Mark + Wordmark</p>
+    <div class="logo-pair">
+
+      <div class="swatch on-light">
+        <div class="swatch-inner">
+          <img src="logo-v1.svg" class="logo-svg" width="280" alt="Regalia logo on light background"
+               style="color: #16110B;">
+          <span class="swatch-label">On Light</span>
+        </div>
+      </div>
+
+      <div class="swatch on-dark">
+        <div class="swatch-inner">
+          <!-- Inline SVG for dark bg so currentColor inherits correctly -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 82" width="280" height="auto"
+               style="color:#F6F1E7; display:block;" aria-label="Regalia logo on dark background">
+            <g transform="translate(44,41)" fill="none">
+              <path d="M0,-34 L26,0 L0,34 L-26,0 Z" stroke="currentColor" stroke-width="1.3"/>
+              <path d="M0,-20 L15,0 L0,20 L-15,0 Z" stroke="currentColor" stroke-width="0.75" opacity="0.38"/>
+              <line x1="0"  y1="-9"  x2="0"   y2="-20" stroke="#C4922E" stroke-width="0.9"/>
+              <line x1="0"  y1="9"   x2="0"   y2="20"  stroke="#C4922E" stroke-width="0.9"/>
+              <line x1="9"  y1="0"   x2="15"  y2="0"   stroke="#C4922E" stroke-width="0.9"/>
+              <line x1="-9" y1="0"   x2="-15" y2="0"   stroke="#C4922E" stroke-width="0.9"/>
+              <circle r="3.5" fill="#C4922E"/>
+            </g>
+            <text x="86" y="37"
+                  font-family="'Cormorant Garamond', Georgia, serif"
+                  font-size="27" font-weight="300" letter-spacing="9"
+                  fill="currentColor">REGALIA</text>
+            <line x1="86" y1="47" x2="306" y2="47" stroke="#C4922E" stroke-width="0.8"/>
+            <text x="87" y="61"
+                  font-family="'Raleway', sans-serif"
+                  font-size="6.8" font-weight="400" letter-spacing="4.2"
+                  fill="#C4922E">LUXURY CURATED</text>
+          </svg>
+          <span class="swatch-label">On Dark</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- ── LOGO 2 ── -->
+  <div class="logo-block">
+    <p class="logo-label">Logo 2 &mdash; Typographic</p>
+    <div class="logo-pair">
+
+      <div class="swatch on-light">
+        <div class="swatch-inner">
+          <img src="logo-v2.svg" class="logo-svg" width="260" alt="Regalia typographic logo on light background"
+               style="color:#16110B;">
+          <span class="swatch-label">On Light</span>
+        </div>
+      </div>
+
+      <div class="swatch on-dark">
+        <div class="swatch-inner">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 80" width="260" height="auto"
+               style="color:#F6F1E7; display:block;" aria-label="Regalia typographic logo on dark background">
+            <text x="12" y="48"
+                  font-family="'Cormorant Garamond', Georgia, serif"
+                  font-size="46" font-weight="300" font-style="italic" letter-spacing="7"
+                  fill="currentColor">REGALIA</text>
+            <line x1="2" y1="57" x2="282" y2="57" stroke="#C4922E" stroke-width="0.9"/>
+            <line x1="12" y1="10" x2="240" y2="10" stroke="currentColor" stroke-width="0.4" opacity="0.25"/>
+            <text x="12" y="72"
+                  font-family="'Raleway', sans-serif"
+                  font-size="6.5" font-weight="300" letter-spacing="5.5"
+                  fill="#C4922E">EST. MMXXVI</text>
+          </svg>
+          <span class="swatch-label">On Dark</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- ── USAGE NOTES ── -->
+  <div class="notes">
+    <div class="note-card">
+      <h3>Logo 1 &mdash; When to use</h3>
+      <p>Best for the site header, business cards, and any context where the mark needs to stand alone at small sizes. The diamond mark works as a standalone favicon or social profile icon. Use the full lockup (mark + wordmark) when space allows.</p>
+    </div>
+    <div class="note-card">
+      <h3>Logo 2 &mdash; When to use</h3>
+      <p>Best for packaging, editorial use, large-format print, and the hero section of campaign materials. The italic serif has more personality at scale. Not recommended below 160px wide &mdash; use Logo 1 for smaller sizes.</p>
+    </div>
+    <div class="note-card">
+      <h3>Colours used</h3>
+      <p>
+        <strong>Warm Black</strong> &mdash; #16110B (primary on light)<br>
+        <strong>Ivory</strong> &mdash; #F6F1E7 (primary on dark)<br>
+        <strong>Cognac</strong> &mdash; #9A6820 / #C4922E (accent, both backgrounds)<br><br>
+        Never place on busy backgrounds. Always use on flat ivory, warm black, or photography with sufficient contrast.
+      </p>
+    </div>
+    <div class="note-card">
+      <h3>Typography</h3>
+      <p>
+        <strong>Display:</strong> Cormorant Garamond, weight 300<br>
+        <strong>Sub-labels:</strong> Raleway, weight 300–400<br><br>
+        Both fonts match the website exactly. Do not substitute with system fonts for formal applications.
+      </p>
+    </div>
+  </div>
+
+</body>
+</html>
